@@ -1,0 +1,299 @@
+nav{
+
+    border:3px solid grey;
+    border-radius: 25px;
+    text-decoration: none;
+    padding:10px;
+    text-transform: capitalize;
+    background-color:bisque;
+}
+
+.mutu a{
+    padding-left: 20px;
+    padding-right: 20px;
+    transform: scale(1.4);
+}  
+
+body {
+    margin: 0;
+    position: relative;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    
+    background-image:url(/6864344.webp);
+    background-size: cover;
+    background-position: center;
+    
+    filter: blur(8px);
+    transform: scale(1.05);
+    
+    z-index: -1;
+}
+body {
+    color:rgb(#FFD700);
+}
+.a{
+    color:black;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 25px;
+    
+}
+.a:hover{
+    background-color: rgb(221, 6, 49);
+    transition-duration: 0.5s;
+     padding: 10px;
+    border-radius: 25px;
+}
+.b{
+    color:black;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 25px;
+    
+}
+.b:hover{
+    background-color: coral;
+    transition-duration: 0.8s;
+    transform: scale(1.8);
+     padding: 10px;
+    border-radius: 25px;
+}
+.c{
+    color:black;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 25px;
+}
+.c:hover{
+    background-color: rgb(130, 255, 80);
+    transition-duration: 1s;
+    transform: scale(2);
+    padding: 10px;
+    border-radius: 25px;
+
+}
+.c{
+    color:black;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 25px;
+}
+.c:hover{
+    background-color: rgb(130, 255, 80);
+    transition-duration: 1s;
+    transform: scale(2);
+    padding: 10px;
+    border-radius: 25px;
+
+}
+.d{
+    color:black;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 25px;
+}
+.d:hover{
+    background-color: rgb(127, 80, 255);
+    transition-duration: 1s;
+    transform: scale(2);
+    padding: 10px;
+    border-radius: 25px;
+
+}
+.d{
+    color:black;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 25px;
+}
+.d:hover{
+    background-color: rgb(127, 80, 255);
+    transition-duration: 1s;
+    transform: scale(2);
+    padding: 10px;
+    border-radius: 25px;
+
+}
+.d{
+    color:black;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 25px;
+}
+.d:hover{
+    background-color: rgb(127, 80, 255);
+    transition-duration: 1s;
+    transform: scale(2);
+    padding: 10px;
+    border-radius: 25px;
+
+}
+.d{
+    color:black;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 25px;
+}
+.d:hover{
+    background-color: rgb(127, 80, 255);
+    transition-duration: 1s;
+    transform: scale(2);
+    padding: 10px;
+    border-radius: 25px;
+
+}
+.e{
+    color:black;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 25px;
+}
+.e:hover{
+    background-color: rgb(255, 80, 182);
+    transition-duration: 1s;
+    transform: scale(2);
+    padding: 10px;
+    border-radius: 25px;
+
+}
+.f{
+    color:black;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 25px;
+}
+.f:hover{
+    background-color: rgb(243, 255, 80);
+    transition-duration: 1s;
+    transform: scale(2);
+    padding: 10px;
+    border-radius: 25px;
+
+}
+.tk{
+    padding-right: 250px;
+    padding-left: 250px;
+    justify-content: center;
+}
+h3{
+    text-align:center;
+    font-size:medium;
+}
+.j h3:hover{
+    background-color: aquamarine;
+}
+.j h4:hover{
+    background-color: deeppink;
+}
+.j h5:hover{
+    background-color: rgb(127, 81, 212);
+}
+.j h5{
+    text-align: center;
+}
+.j p{
+    text-align: center;
+}
+.j p:hover{
+    background-color: gold;
+}
+.j caption{
+    text-align: center;
+
+}
+.j caption:hover{
+    background-color: orange;
+}
+.p{
+    text-align: center;
+}
+.g{
+    width:200;
+    justify-content: center;
+    padding-left: 200px;
+    text-align:left;
+}
+.g ul{
+    text-align:start;
+}
+.yy{
+    width:200;
+    justify-content: center;
+    padding-left: 200px;
+    padding-right: 250px;
+    text-align:left;
+}
+.yy ul{
+    text-align:start;
+}
+.zzz{
+    width:200;
+    justify-content: center;
+    padding-left:200px;
+    padding-right: 250px;
+    text-align:left;
+}
+.zzz ul{
+    text-align:start;
+}
+.rrr{
+    width:200;
+    justify-content: center;
+    padding-left:200px;
+    padding-right: 250px;
+    text-align:left;
+}
+.rrr ul{
+    text-align:start;
+}
+.eee{
+    width:200;
+    justify-content: center;
+    padding-left:200px;
+    padding-right: 250px;
+    text-align:left;
+}
+.eee ul{
+    text-align:start;
+}
+
+.ttt{
+    width:200;
+    justify-content: center;
+    padding-left:200px;
+    padding-right: 250px;
+    text-align:left;
+}
+.ggg{
+    width:200;
+    justify-content: center;
+    padding-left:200px;
+    padding-right: 250px;
+    text-align:left;
+}
+.hhh{
+    width:200;
+    justify-content: center;
+    padding-left:200px;
+    padding-right: 250px;
+    text-align:left;
+}
+.fff{
+    width:200;
+    justify-content: center;
+    padding-left:200px;
+    padding-right: 250px;
+    text-align:left;
+}
+.sss{
+    width:200;
+    justify-content: center;
+    padding-left:200px;
+    padding-right: 250px;
+    text-align:left;
+}
